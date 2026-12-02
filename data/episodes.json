@@ -1,6 +1,26 @@
 {
   "episodes": [
     {
+      "id": "7534494c-175c-413d-85f7-591142351705",
+      "title": "ÚLTIMA HORA | ¿El fin de una era? Sánchez y el futuro de España según Miguel Anxo Bastos",
+      "number": null,
+      "part": null,
+      "kind": "ultima-hora",
+      "published": "2026-12-01T17:55:15+00:00",
+      "duration_seconds": 3054,
+      "description": "Dos días después de las elecciones generales y apenas un día después de que Pedro Sánchez anunciase su dimisión como secretario general del PSOE, charlo con Miguel Anxo Bastos, politólogo y profesor de Ciencia Política de la Universidad de Santiago de Compostela, en este episodio especial de LO QUE TÚ DIGAS.\n\nAnalizamos los resultados electorales, el futuro del PSOE, las diferencias ideológicas entre el PP y Vox y los riesgos que entrañaría para este último entrar en un Gobierno de coalición. Recuperamos también aquella célebre intervención en la que Bastos advertía a Juan Carlos Monedero de los peligros que acechaban a Podemos y nos preguntamos si Vox podría acabar sufriendo un destino similar.\n\nUna conversación para entender qué ha pasado, por qué ha pasado y qué podemos esperar de esta nueva etapa política en España.",
+      "links": [],
+      "audio_url": "https://traffic.megaphone.fm/APO6322121744.mp3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43154990/ff0931e5f596572c.jpg",
+      "spotify_url": "https://podcasters.spotify.com/pod/show/alex-fidalgo4/episodes/LTIMA-HORA--El-fin-de-una-era--Snchez-y-el-futuro-de-Espaa-segn-Miguel-Anxo-Bastos-e3tc0dp",
+      "ivoox_url": "https://www.ivoox.com/ultima-hora-el-fin-era-sanchez-audios-mp3_rf_184685460_1.html",
+      "youtube_url": "https://www.youtube.com/watch?v=4kZwQAOyzMg",
+      "first_seen": "2026-12-02T05:12:44+00:00",
+      "ivoox_id": "184685460",
+      "youtube_id": "4kZwQAOyzMg",
+      "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/eb46c193-44eb-4de7-8be7-aed0202373ab/lo-que-t%C3%BA-digas-con-alex-fidalgo-%C3%BAltima-hora-%C2%BFel-fin-de-una-era-s%C3%A1nchez-y-el-futuro-de-espa%C3%B1a-seg%C3%BAn-miguel-anxo-bastos"
+    },
+    {
       "id": "1bd7f7c6-4dea-4e00-912b-b334e1be5935",
       "title": "Más Allá del Crimen: ¿Qué Nos Enseñan Los Asesinos? - Francisco Pérez Caballero - #571",
       "number": 571,
@@ -12325,5 +12345,5 @@
       "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/0347b5e0-e440-4da8-a677-1de896db2499/lo-que-t%C3%BA-digas-con-alex-fidalgo-1-jm-mulet---ciencia-nutrici%C3%B3n-y-medicina-y-pseudomedicina"
     }
   ],
-  "updated_at": "2026-12-01T09:38:39+00:00"
+  "updated_at": "2026-12-02T05:12:48+00:00"
 }
