@@ -1,6 +1,29 @@
 {
   "episodes": [
     {
+      "id": "910af925-f3e0-4fca-a7b4-2763d10286bc",
+      "title": "Los archivos secretos de los Illuminati - Luis Antonio Muñoz",
+      "number": null,
+      "part": null,
+      "kind": "episodio",
+      "published": "2026-12-08T14:21:23+00:00",
+      "duration_seconds": 5415,
+      "description": "Este episodio está patrocinado por Holded, el software de facturación y mucho más para emprendedores, PYMES y autónomos. Pruébalo gratis en este enlace: https://www.holded.com/es/lp_other_mobile?utm_source=podcast&utm_medium=sponsorship&utm_campaign=podcast_fluir_lo_que_tu_digas¿Qué hay de cierto en las historias que vinculan a los Illuminati con el mundo de la música? ¿Por qué artistas como Madonna, Beyoncé, Jay-Z o Rosalía recurren a una simbología que tantos asocian con las sociedades secretas?\n\nLuis, autor de La música oculta de los Illuminati: de Mozart a Rosalía, nos adentra en la historia de esta organización, sus infiltrados entre las élites, sus códigos secretos y sus vínculos con grandes compositores como Mozart y Beethoven. Una conversación sobre el poder, el ocultismo, la industria musical y la fascinación que seguimos sintiendo, más de dos siglos después, por los Illuminati.",
+      "links": [
+        "https://www.holded.com/es/lp_other_mobile?utm_source=podcast&utm_medium=sponsorship&utm_campaign=podcast_fluir_lo_que_tu_digas¿Qué"
+      ],
+      "audio_url": "https://traffic.megaphone.fm/APO6707778598.mp3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43154990/ff0931e5f596572c.jpg",
+      "spotify_url": "https://podcasters.spotify.com/pod/show/alex-fidalgo4/episodes/Los-archivos-secretos-de-los-Illuminati---Luis-Antonio-Muoz-e3tnvei",
+      "ivoox_url": "https://www.ivoox.com/archivos-secretos-illuminati-luis-audios-mp3_rf_185023908_1.html",
+      "youtube_url": "https://www.youtube.com/watch?v=Ro2AH1WEusA",
+      "first_seen": "2026-12-08T19:53:39+00:00",
+      "ivoox_id": "185023908",
+      "youtube_id": "Ro2AH1WEusA",
+      "apple_url": "https://podcasts.apple.com/es/podcast/los-archivos-secretos-de-los-illuminati-luis-antonio-mu%C3%B1oz/id1245349669?i=1000806390901",
+      "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/84a497a5-4320-49fe-8d3b-b9604cb03d1b/lo-que-t-digas-con-alex-fidalgo-los-archivos-secretos-de-los-illuminati--luis-antonio-muoz"
+    },
+    {
       "id": "deb7c8d0-f71a-49c6-bee9-bc63dff1fae6",
       "title": "De Hollywood a revolucionar las MMA en España | Arturo Guillén (WOW FC) - #572",
       "number": 572,
@@ -12367,5 +12390,5 @@
       "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/0347b5e0-e440-4da8-a677-1de896db2499/lo-que-t%C3%BA-digas-con-alex-fidalgo-1-jm-mulet---ciencia-nutrici%C3%B3n-y-medicina-y-pseudomedicina"
     }
   ],
-  "updated_at": "2026-12-04T16:31:55+00:00"
+  "updated_at": "2026-12-08T19:53:46+00:00"
 }
