@@ -1,6 +1,29 @@
 {
   "episodes": [
     {
+      "id": "a2b38218-6cc0-4f41-b5e1-193cee7faaf4",
+      "title": "Los investigadores de lo sobrenatural del Vaticano - Javier Sierra",
+      "number": null,
+      "part": null,
+      "kind": "episodio",
+      "published": "2026-12-10T21:01:01+00:00",
+      "duration_seconds": 6886,
+      "description": "¿Por qué aparecen objetos que recuerdan a ovnis en pinturas del Renacimiento? ¿Y si la Gioconda que Leonardo da Vinci entregó a su cliente fuese la que hoy se encuentra en el Museo del Prado? ¿Cómo investiga el Vaticano los supuestos milagros?\n\nEl escritor y periodista Javier Sierra regresa a LO QUE TÚ DIGAS para adentrarnos en algunos de los grandes enigmas de nuestra historia. Hablamos de la posible vinculación de Gaudí con la masonería y su posterior conversión religiosa, de la obsesión de Salvador Dalí por vencer a la muerte, de fenómenos aparentemente sobrenaturales y de los misterios que esconden lugares y obras de arte que todos creemos conocer.\n\nTambién nos adentramos en el universo de *La estación fantasma: el secreto de Gaudí*, su nuevo proyecto sonoro: https://www.catalunya.com/es/podcasts/la-estacion-fantasma",
+      "links": [
+        "https://www.catalunya.com/es/podcasts/la-estacion-fantasma"
+      ],
+      "audio_url": "https://traffic.megaphone.fm/APO4052632734.mp3",
+      "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/43154990/ff0931e5f596572c.jpg",
+      "spotify_url": "https://podcasters.spotify.com/pod/show/alex-fidalgo4/episodes/Los-investigadores-de-lo-sobrenatural-del-Vaticano---Javier-Sierra-e3tvmio",
+      "ivoox_url": "https://www.ivoox.com/investigadores-lo-sobrenatural-del-vaticano-audios-mp3_rf_185183105_1.html",
+      "youtube_url": "https://www.youtube.com/watch?v=PsRqc0LqGXY",
+      "first_seen": "2026-12-11T10:41:26+00:00",
+      "ivoox_id": "185183105",
+      "youtube_id": "PsRqc0LqGXY",
+      "apple_url": "https://podcasts.apple.com/es/podcast/los-investigadores-de-lo-sobrenatural-del-vaticano/id1245349669?i=1000806847654",
+      "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/b6fd82c6-04ee-4850-a658-0c2dc1fda5af/lo-que-t-digas-con-alex-fidalgo-los-investigadores-de-lo-sobrenatural-del-vaticano--javier-sierra"
+    },
+    {
       "id": "910af925-f3e0-4fca-a7b4-2763d10286bc",
       "title": "Los archivos secretos de los Illuminati - Luis Antonio Muñoz",
       "number": null,
@@ -12390,5 +12413,5 @@
       "amazon_url": "https://music.amazon.es/podcasts/8d40639a-0141-4f6f-8461-5a237bfdbc48/episodes/0347b5e0-e440-4da8-a677-1de896db2499/lo-que-t%C3%BA-digas-con-alex-fidalgo-1-jm-mulet---ciencia-nutrici%C3%B3n-y-medicina-y-pseudomedicina"
     }
   ],
-  "updated_at": "2026-12-08T19:53:46+00:00"
+  "updated_at": "2026-12-11T10:41:32+00:00"
 }
